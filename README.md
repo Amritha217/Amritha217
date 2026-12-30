@@ -42,6 +42,13 @@ I'm a passionate **AI/ML and Data Analytics enthusiast** with hands-on experienc
   Built a multi-user RAG document Q&A platform combining hybrid FAISS + BM25 retrieval, cross-encoder reranking, and Groq LLM inference with hallucination-aware response gating.
 
 
+- **[SupplyLens AI — Supply Chain Risk & Demand Platform](https://github.com/Amritha217/SupplyLens-AI-Supply-Chain-Risk-Demand-Platform)**  
+  <img src="https://img.icons8.com/ios/40/ffffff/artificial-intelligence.png"/> Python · Scikit-learn · XGBoost · LightGBM · LangGraph · LangChain · SQL · MCP · MLflow  
+
+  Built an AI-powered supply chain platform featuring late-delivery risk prediction on 180K+ order records, weekly demand forecasting for 118 products, and a LangGraph-based AI assistant using SQL and MCP tools to investigate risks and recommend actions with human approval.
+
+  
+
 - **Trusted Federated Learning**  
   <img src="https://img.icons8.com/ios/40/ffffff/network.png"/>
 
